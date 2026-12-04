@@ -1,5 +1,15 @@
 window.newsItems = [
   {
+    "issueNumber": 5,
+    "date": "2026-11-15",
+    "type": "Committee",
+    "title": "ASTA - Agentic Software Testing workshop 2027 is accepted at ICST",
+    "details": "ASTA 2027 workshop was accepted as ICST workshop",
+    "link": "https://conf.researchr.org/track/icst-2027/asta-2027-papers#About",
+    "linkLabel": "More information",
+    "sourceIssueUrl": "https://github.com/Fulcinator/TommasoFulcini/issues/5"
+  },
+  {
     "issueNumber": 2,
     "date": "2026-07-29",
     "type": "Other",
