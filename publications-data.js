@@ -115,6 +115,29 @@ window.publicationsData = [
 }`
   },
   {
+    key: "aryan2026icsttoolcompetition",
+    year: 2026,
+    meta: "Conference · ICST",
+    title: "ICST Tool Competition 2026 - SDC Testing Track",
+    authors: [
+      "Prakash Aryan",
+      "Christian Birchler",
+      "Tommaso Fulcini",
+      "Luigi Libero Lucio Starace",
+      "Sebastiano Panichella"
+    ],
+    irisHandle: "/handle/11583/3019111",
+    sourceUrl: "https://iris.polito.it/handle/11583/3019111",
+    bibtex: `@inproceedings{aryan2026icsttoolcompetition,
+  author = {Prakash Aryan and Christian Birchler and Tommaso Fulcini and Luigi Libero Lucio Starace and Sebastiano Panichella},
+  title = {ICST Tool Competition 2026 - SDC Testing Track},
+  booktitle = {ICST},
+  year = {2026},
+  pages = {503--506},
+  doi = {10.1109/ICST69053.2026.00069}
+}`
+  },
+  {
     key: "aryan2026sbftcompetition",
     year: 2026,
     meta: "Workshop · SBFT 2026",
