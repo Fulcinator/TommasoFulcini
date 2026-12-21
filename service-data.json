@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "sources": [
     {
       "id": "researchr",
@@ -39,6 +39,17 @@
       },
       "roleType": "program_committee",
       "url": "https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee",
+      "source": "researchr"
+    },
+    {
+      "id": "2027-issta-program-committee-research-papers",
+      "year": 2027,
+      "title": {
+        "it": "ISSTA 2027 · Articoli di ricerca",
+        "en": "ISSTA 2027 · Research Papers"
+      },
+      "roleType": "program_committee",
+      "url": "https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee",
       "source": "researchr"
     },
     {
